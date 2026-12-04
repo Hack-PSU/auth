@@ -1172,27 +1172,40 @@
     tslib "^2.8.1"
     tsyringe "^4.10.0"
 
-"@posthog/browser-common@^0.10.7":
-  version "0.10.7"
-  resolved "https://registry.yarnpkg.com/@posthog/browser-common/-/browser-common-0.10.7.tgz#a4b1acac9d3166d8f7da045b0bf5f2d3d89b88c0"
-  integrity sha512-1V2SBu7gxVbroZk49YsCM++K9qy3qcrOaylemjkkTPvACgAGwm0Y/AkJN2eRZO1YME0FnagF6QKBaXmq3o0e8g==
+"@posthog/browser-common@^0.15.5":
+  version "0.15.5"
+  resolved "https://registry.yarnpkg.com/@posthog/browser-common/-/browser-common-0.15.5.tgz#a6f88accb5a3d7b26eb904c0826205fba40e42ac"
+  integrity sha512-Dvh6Tr4mHyGxHr7DYjvrJA1tdMx2Eg2SZplzTzAtslLWuU3+/AjE1xUs6EVCeEO19OPQtG7C7P18p2kSCgILUA==
   dependencies:
-    "@posthog/core" "^1.63.2"
-    "@posthog/types" "^1.420.0"
-    dompurify "^3.4.13"
+    "@posthog/core" "^1.71.1"
+    "@posthog/types" "^1.428.1"
+    dompurify "^3.4.18"
+    fflate "^0.4.8"
     preact "^10.29.3"
 
-"@posthog/core@^1.63.2", "@posthog/core@^1.64.1":
+"@posthog/core@^1.64.1":
   version "1.64.1"
   resolved "https://registry.yarnpkg.com/@posthog/core/-/core-1.64.1.tgz#532ab52eb0370e9c4da0613f867e6ddf9d550559"
   integrity sha512-2ziryOLWTxftHrTLhGYQzLHDpPughaRRi/+L1vhg4cQFHJfgTevMzAz21R1zR7MKFDkyJ9lCJD/K2jxIkGbnfg==
   dependencies:
     "@posthog/types" "^1.421.0"
 
-"@posthog/types@^1.420.0", "@posthog/types@^1.421.0", "@posthog/types@^1.421.1":
+"@posthog/core@^1.71.1", "@posthog/core@^1.71.3":
+  version "1.71.5"
+  resolved "https://registry.yarnpkg.com/@posthog/core/-/core-1.71.5.tgz#e4150d5d90c9e1d413eb400722766441755f2b00"
+  integrity sha512-Pb4naVWUO6EwdlB1PkBp0sQxQVCTFPCYD1uHIktlIOWbsiwxz85KyHjrGMaj80evf6H4dC7IJXXMQMXi0jInSQ==
+  dependencies:
+    "@posthog/types" "^1.428.1"
+
+"@posthog/types@^1.421.0":
   version "1.421.1"
   resolved "https://registry.yarnpkg.com/@posthog/types/-/types-1.421.1.tgz#8e35f5d08b10d11c9809f24f55fc19276c3c2e6f"
   integrity sha512-475eg+usYiQ2m7GfxgylnBTVa3aPsEfaE6gQoDvg5nEkWAjcNiGm1u3WsESOErfrFFUajpYcxc71JCzfdoJ8gg==
+
+"@posthog/types@^1.428.1":
+  version "1.428.1"
+  resolved "https://registry.yarnpkg.com/@posthog/types/-/types-1.428.1.tgz#c25f7361b32c0ec8498e3624e4d7a015a2f99da7"
+  integrity sha512-Aq35UVDX/fUIlsfIYtau18Rn10ZCcNy9fEwkED6GfsvCjYn+VGE1EtXj/qZN+3RmBkltBxRAzNw2XTXgxuXD7Q==
 
 "@protobufjs/aspromise@^1.1.1", "@protobufjs/aspromise@^1.1.2":
   version "1.1.2"
@@ -2185,10 +2198,10 @@ doctrine@^2.1.0:
   dependencies:
     esutils "^2.0.2"
 
-dompurify@^3.4.13:
-  version "3.4.17"
-  resolved "https://registry.yarnpkg.com/dompurify/-/dompurify-3.4.17.tgz#074bbb24eaa419535ac19ffe7f663104b0e1543d"
-  integrity sha512-B/pSlYVHQ58kqISD/yDjuJ1yfzI34m1gF4lAod2bwSRhiN4K5Cl3H8Af7hqB2PmTL911tdEudnnXn5FnhRoz0w==
+dompurify@^3.4.18:
+  version "3.5.1"
+  resolved "https://registry.yarnpkg.com/dompurify/-/dompurify-3.5.1.tgz#554f0ec067e61a0952c4d922e4a89b0809331558"
+  integrity sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==
   optionalDependencies:
     "@types/trusted-types" "^2.0.7"
 
@@ -3976,15 +3989,15 @@ postcss@^8.5.25:
     source-map-js "^1.2.2"
 
 posthog-js@^1.257.0:
-  version "1.447.3"
-  resolved "https://registry.yarnpkg.com/posthog-js/-/posthog-js-1.447.3.tgz#c1c718047cd0b83882dc5dc00dacf9749813a1e8"
-  integrity sha512-tNuh/o65vIzvm+n60oFYNUxaM7JsSrsFGY9fPu2DvB0ZCU2qOeai8jl+D7JUV+iJ9kiXHX0R6JUAAhq/1GbjzA==
+  version "1.457.10"
+  resolved "https://registry.yarnpkg.com/posthog-js/-/posthog-js-1.457.10.tgz#0bc1eea5342becbf1e358debd1e8350322d38d1c"
+  integrity sha512-t/t4XFFuY4DyRxkcrYSmjOWPuD42iegV6r7cIAgxq5Tx4U7Eyx6p2Mjp8oxoUZgtIjL3URV0da1cSBi7YAdACQ==
   dependencies:
-    "@posthog/browser-common" "^0.10.7"
-    "@posthog/core" "^1.64.1"
-    "@posthog/types" "^1.421.1"
+    "@posthog/browser-common" "^0.15.5"
+    "@posthog/core" "^1.71.3"
+    "@posthog/types" "^1.428.1"
     core-js "^3.49.0"
-    dompurify "^3.4.13"
+    dompurify "^3.4.18"
     fflate "^0.4.8"
     preact "^10.29.3"
     query-selector-shadow-dom "^1.0.1"
