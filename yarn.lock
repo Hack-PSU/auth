@@ -1190,7 +1190,7 @@
   dependencies:
     "@posthog/types" "^1.421.0"
 
-"@posthog/core@^1.71.1", "@posthog/core@^1.71.3":
+"@posthog/core@^1.71.1", "@posthog/core@^1.71.5":
   version "1.71.5"
   resolved "https://registry.yarnpkg.com/@posthog/core/-/core-1.71.5.tgz#e4150d5d90c9e1d413eb400722766441755f2b00"
   integrity sha512-Pb4naVWUO6EwdlB1PkBp0sQxQVCTFPCYD1uHIktlIOWbsiwxz85KyHjrGMaj80evf6H4dC7IJXXMQMXi0jInSQ==
@@ -3989,12 +3989,12 @@ postcss@^8.5.25:
     source-map-js "^1.2.2"
 
 posthog-js@^1.257.0:
-  version "1.457.10"
-  resolved "https://registry.yarnpkg.com/posthog-js/-/posthog-js-1.457.10.tgz#0bc1eea5342becbf1e358debd1e8350322d38d1c"
-  integrity sha512-t/t4XFFuY4DyRxkcrYSmjOWPuD42iegV6r7cIAgxq5Tx4U7Eyx6p2Mjp8oxoUZgtIjL3URV0da1cSBi7YAdACQ==
+  version "1.457.11"
+  resolved "https://registry.yarnpkg.com/posthog-js/-/posthog-js-1.457.11.tgz#a20299cdffa7aa61ee6476585446196960d32766"
+  integrity sha512-HaNIvdm4eVt1DYwQ7HsBcPNncLqR/w+yzL9RorWSGzxQI/cQ+09x91tacTSNK9idpQdIPS5CO08R6dMxXC10wg==
   dependencies:
     "@posthog/browser-common" "^0.15.5"
-    "@posthog/core" "^1.71.3"
+    "@posthog/core" "^1.71.5"
     "@posthog/types" "^1.428.1"
     core-js "^3.49.0"
     dompurify "^3.4.18"
